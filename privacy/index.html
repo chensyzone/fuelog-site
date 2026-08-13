@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー — Fuelog</title>
+<meta name="description" content="燃費記録アプリ Fuelog のプライバシーポリシー。利用者のデータを開発者のサーバーに送信・保存しません。">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <a class="brand" href="/">
+    <svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <linearGradient id="d" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#c44fe0"/><stop offset="1" stop-color="#8b3fc4"/>
+        </linearGradient>
+        <clipPath id="c"><path d="M50 14 C50 14 77 42 77 64 a27 27 0 1 1 -54 0 C23 42 50 14 50 14 Z"/></clipPath>
+      </defs>
+      <path d="M50 14 C50 14 77 42 77 64 a27 27 0 1 1 -54 0 C23 42 50 14 50 14 Z" fill="url(#d)"/>
+      <g clip-path="url(#c)">
+        <path d="M18 60 q8 -5 16 0 t16 0 t16 0 t16 0 V94 H18 Z" fill="#fff" opacity=".26"/>
+        <path d="M18 60 q8 -5 16 0 t16 0 t16 0 t16 0" fill="none" stroke="#fff" stroke-width="3.2" opacity=".85"/>
+      </g>
+    </svg>
+    <b>Fuelog</b>
+  </a>
+  <h1>プライバシーポリシー</h1>
+  <p class="updated">最終更新日: 2026-08-12</p>
+</header>
+
+<p class="lead">
+  本ポリシーは、燃費記録アプリ「Fuelog」（以下「本アプリ」）における利用者情報の取扱いを定めるものです。
+  <strong>本アプリは、利用者のデータを開発者のサーバーに送信・保存しません。</strong>
+  データは原則として利用者の端末内に保存され、同期を有効にした場合のみ利用者自身の Google ドライブに保存されます。
+</p>
+
+<h2>1. 取得する情報と利用目的</h2>
+<div class="tableWrap">
+<table>
+  <tr><th>情報</th><th>取得タイミング</th><th>目的</th><th>保存先</th></tr>
+  <tr>
+    <td>車両・給油記録（給油量・単価・走行距離・スタンド名等）</td>
+    <td>利用者の入力時</td>
+    <td>燃費の記録・計算・表示</td>
+    <td>端末内（SQLite）</td>
+  </tr>
+  <tr>
+    <td>位置情報（緯度・経度）</td>
+    <td>「GPSで位置を記録」をオンにした給油時のみ</td>
+    <td>給油スタンドの位置記録、近くの過去スタンド名の自動入力</td>
+    <td>端末内（記録に内包）</td>
+  </tr>
+  <tr>
+    <td>Google アカウント情報・ドライブ内アプリ専用領域</td>
+    <td>「Google ドライブ同期」を有効化した場合のみ</td>
+    <td>端末間でのデータ同期</td>
+    <td>利用者自身の Google ドライブ（appDataFolder）</td>
+  </tr>
+  <tr>
+    <td>購入状態（サブスクの有無）</td>
+    <td>アプリ内課金の利用時</td>
+    <td>機能の有効化判定</td>
+    <td>端末内キャッシュ ＋ Google Play</td>
+  </tr>
+</table>
+</div>
+<ul>
+  <li>位置情報は<strong>「GPSで位置を記録」を明示的にオンにしたときのみ</strong>取得します。常時取得・バックグラウンド取得は行いません。</li>
+  <li>開発者が独自に運用するサーバーは存在せず、上記以外の第三者へデータを送信することはありません。</li>
+</ul>
+
+<h2>2. 第三者サービス</h2>
+<p>本アプリは以下の Google のサービスを利用します。各社のプライバシーポリシーが適用されます。</p>
+<ul>
+  <li><strong>Google ドライブ / Google サインイン</strong>（同期を有効化した場合）— データは利用者自身のドライブのアプリ専用領域に保存。</li>
+  <li><strong>Google Play 課金（アプリ内サブスクリプション）</strong> — 購入処理・課金は Google Play が行い、開発者はカード情報等の決済情報を取得しません。</li>
+  <li>位置情報の住所変換等に OS（端末）の機能を利用する場合があります（外部の地図 API は使用しません）。</li>
+</ul>
+
+<h2>3. データの共有・販売</h2>
+<p>取得した情報を第三者に販売・貸与・提供することはありません。</p>
+
+<h3>3-1. SNS への共有（任意・利用者操作）</h3>
+<p>本アプリには、燃費の記録を画像にして X（旧 Twitter）等の SNS へ共有できる機能があります。</p>
+<ul>
+  <li>共有は<strong>利用者がボタンを押したときのみ</strong>実行され、自動投稿は行いません。X 等への API 連携・自動送信は行わず、<strong>OS 標準の共有シート</strong>を通じて利用者自身が投稿します。</li>
+  <li>共有画像には利用者が選んだ情報（燃費・カタログ比・エコスコア・任意で車両名）のみを描画します。<strong>位置情報（緯度・経度）・スタンド名・走行距離計（ODO）の実数値は画像に含めません。</strong></li>
+  <li>共有時、投稿用のハッシュタグを端末のクリップボードへコピーします（投稿欄への貼り付け用）。</li>
+  <li>投稿後のデータの取扱いは、共有先サービス（X 等）のプライバシーポリシーに従います。</li>
+</ul>
+
+<h2>4. データの保持と削除</h2>
+<ul>
+  <li>端末内データは、アプリの「すべてのデータを削除」またはアプリのアンインストールで削除されます。</li>
+  <li>Google ドライブ上の同期データは、利用者が Google ドライブのアプリデータから削除できます。</li>
+  <li>位置情報を含む各給油記録は、該当記録の削除によって消去されます。</li>
+</ul>
+
+<h2>5. 課金</h2>
+<ul>
+  <li>「Fuelog Pro」には<strong>年額 ¥1,200</strong>（自動更新サブスクリプション、商品ID: <code>fuelog_pro_yearly</code>）と<strong>買い切り ¥1,800</strong>（<code>fuelog_pro_lifetime</code>）の2プランがあります。1台目の車両は無料で利用できます。</li>
+  <li>購入・支払いはすべて Google Play Billing を通じて行われます。購入・解約・更新は Google Play の定期購入管理から行えます。</li>
+</ul>
+
+<h2>6. 子ども</h2>
+<p>本アプリは特に子どもを対象としていません。</p>
+
+<h2>7. 変更</h2>
+<p>本ポリシーは必要に応じて改定します。重要な変更はアプリまたは公開ページで告知します。</p>
+
+<h2>8. お問い合わせ</h2>
+<p>連絡先: <a href="mailto:REPLACE_WITH_CONTACT_EMAIL">REPLACE_WITH_CONTACT_EMAIL</a></p>
+
+<footer>
+  <a href="/">Fuelog</a>
+  <a href="/terms/">利用規約</a>
+</footer>
+
+</div>
+</body>
+</html>

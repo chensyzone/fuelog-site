@@ -1,0 +1,9 @@
+{
+  // 静的アセットのみを配信する Worker（スクリプトなし）。
+  // public/ の中身がサイトのルートになる。README.md とこの設定ファイルは配信されない。
+  "name": "fuelog-site",
+  "compatibility_date": "2026-08-14",
+  "assets": {
+    "directory": "./public"
+  }
+}

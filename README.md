@@ -22,21 +22,16 @@ Google Play に登録する**プライバシーポリシー URL** と、**利用
 
 ---
 
-## 🔴 公開前に必ず置換するプレースホルダ
+## 確定値（2026-08-14 記入済み）
 
-| プレースホルダ | 入れる値 | 出現箇所 |
+| 項目 | 値 | 出現箇所 |
 |---|---|---|
-| `REPLACE_WITH_CONTACT_EMAIL` | 連絡先メールアドレス | `index.html` / `privacy/index.html` / `terms/index.html` |
-| `REPLACE_WITH_PROVIDER_NAME` | 提供者の名義（個人名 または 屋号） | `terms/index.html` 第1条 |
-| `REPLACE_WITH_COURT` | 管轄裁判所（例: 東京地方裁判所） | `terms/index.html` 第10条 |
+| 連絡先 | `support@fuelog.net` | `index.html` / `privacy/index.html` / `terms/index.html` |
+| 提供者 | 辰巳 優作 | `privacy/index.html` 8章 / `terms/index.html` 第1条 |
+| 管轄裁判所 | 静岡地方裁判所 | `terms/index.html` 第10条 |
+| 公開ドメイン | `fuelog.net` | — |
 
-```bash
-cd publish/site
-grep -rn "REPLACE_WITH_" .          # 残りを確認
-sed -i 's/REPLACE_WITH_CONTACT_EMAIL/support@example.com/g' index.html privacy/index.html terms/index.html
-sed -i 's/REPLACE_WITH_PROVIDER_NAME/○○/g' terms/index.html
-sed -i 's/REPLACE_WITH_COURT/○○地方裁判所/g' terms/index.html
-```
+置換漏れがないことは `grep -rn "REPLACE_WITH_" .` が**この README 以外で空**になることで確認できる。
 
 > ⚠️ **利用規約の本文は雛形です。法的助言ではありません。**
 > 特に第7条（免責）と第10条（管轄）は、消費者契約法との関係で有効性が争われうる論点を含みます。
